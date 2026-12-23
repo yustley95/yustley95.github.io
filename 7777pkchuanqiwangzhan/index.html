@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7777pk传奇网站发布网_传奇新服开服表_传奇发布站</title>
+<meta name="description" content="7777pk传奇网站发布网是专注传奇游戏的开服信息发布站，每日更新传奇新服开服表、复古传奇、高爆版本与打金攻略，为玩家提供稳定可靠的传奇游戏资讯与选服参考。">
+<meta name="keywords" content="7777pk传奇网站发布网,传奇开服表,传奇新服,复古传奇,传奇发布站">
+<meta property="og:title" content="7777pk传奇网站发布网_传奇新服开服表_传奇发布站">
+<meta property="og:description" content="每日更新传奇新服开服表，汇总复古传奇、高爆版本与打金攻略，帮助玩家快速找到合适的传奇开服信息。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2410c;
+  --brand-dark:#7c2d12;
+  --brand-light:#fb923c;
+  --accent:#f59e0b;
+  --ink:#1f2328;
+  --ink-soft:#4b5563;
+  --line:#e5e1da;
+  --bg:#fdf9f4;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,35,40,.08);
+  --shadow-lg:0 14px 40px rgba(124,45,18,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:800;letter-spacing:.3px}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,1.95rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+.section-head{margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:rgba(194,65,12,.1);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-soft);max-width:62ch;margin-bottom:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-light);color:#fff}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#fff;font-size:.82rem;
+}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;padding:.5rem 0;gap:1rem}
+.topbar strong{color:var(--accent)}
+
+/* 导航 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,249,244,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:clamp(1.05rem,2.6vw,1.3rem);font-weight:900;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.85rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(194,65,12,.35);
+}
+nav.mainnav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.mainnav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;font-weight:600;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{background:rgba(194,65,12,.1);color:var(--brand-dark)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;font:inherit;font-weight:700;border-radius:10px;
+  padding:.62rem 1.15rem;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;box-shadow:0 6px 16px rgba(194,65,12,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(194,65,12,.38)}
+.btn-ghost{background:rgba(194,65,12,.08);color:var(--brand-dark)}
+.btn-ghost:hover{background:rgba(194,65,12,.16)}
+.menu-toggle{display:none;background:rgba(194,65,12,.08);color:var(--brand-dark);border:none;border-radius:10px;padding:.55rem .7rem;font-size:1.1rem;cursor:pointer}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(245,158,11,.28),transparent 60%),
+    radial-gradient(700px 380px at 8% 110%,rgba(194,65,12,.22),transparent 62%),
+    linear-gradient(180deg,#fff8f0,#fdf9f4);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(2.2rem,6vw,4.2rem) 0;
+}
+.hero h1 span{color:var(--brand)}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats .num{font-size:clamp(1.3rem,3vw,1.7rem);font-weight:900;color:var(--brand-dark);line-height:1.1}
+.hero-stats .lbl{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:var(--shadow-lg);border:4px solid #fff}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.84rem;font-weight:700;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+}
+.hero-badge .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+
+/* 公告滚动 */
+.notice{margin-top:-1px}
+.notice-inner{display:grid;grid-template-columns:1.25fr .75fr;gap:1.6rem;align-items:start}
+.notice-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.notice-list li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-light);
+  border-radius:10px;padding:.8rem 1rem;font-size:.93rem;color:var(--ink-soft);
+  transition:box-shadow .2s,transform .2s,border-color .2s;
+}
+.notice-list li:hover{box-shadow:var(--shadow);transform:translateX(3px);border-left-color:var(--brand)}
+.notice-list li b{color:var(--brand-dark)}
+.info-box{background:linear-gradient(160deg,#fff,#fff6ec);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;box-shadow:var(--shadow)}
+.info-box h3{margin-bottom:.6rem}
+.info-box ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.92rem}
+.info-box li{margin-bottom:.35rem}
+
+/* 筛选工具条 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font:inherit;font-size:.86rem;font-weight:700;
+  padding:.38rem .85rem;border-radius:999px;cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(194,65,12,.3)}
+.search-box{position:relative;display:flex;align-items:center;min-width:200px;flex:1 1 220px;max-width:300px}
+.search-box input{
+  width:100%;font:inherit;font-size:.92rem;padding:.55rem .9rem .55rem 2.2rem;border-radius:10px;
+  border:1px solid var(--line);background:#fdf9f4;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-light);background:#fff;box-shadow:0 0 0 3px rgba(251,146,60,.2)}
+.search-box .ico{position:absolute;left:.75rem;color:var(--ink-soft);font-size:.95rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(31,35,40,.04);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(194,65,12,.28)}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#f3ece3}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(124,45,18,.92);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.45rem;font-size:1.06rem}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.78rem;color:var(--ink-soft);margin-bottom:.8rem}
+.meta span{display:inline-flex;align-items:center;gap:.3rem}
+.meta .hot{color:var(--brand);font-weight:700}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.actions{display:flex;gap:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font:inherit;font-size:.8rem;font-weight:700;
+  border-radius:9px;padding:.32rem .6rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-dark);background:#fff7ee}
+.act.liked{background:#fff1f0;border-color:#fca5a5;color:#dc2626}
+.act.saved{background:#fffbea;border-color:var(--accent);color:#b45309}
+.empty-state{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand-light),transparent)}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.42rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 3px rgba(194,65,12,.12);
+}
+.timeline h3{font-size:1rem;margin-bottom:.25rem}
+.timeline .time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.5px}
+.timeline p{font-size:.92rem;color:var(--ink-soft);margin-bottom:0}
+
+/* 攻略双栏 */
+.explain{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.explain-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:4px solid #fff}
+.qa{display:grid;gap:.7rem}
+.qa details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.qa details[open]{border-color:rgba(194,65,12,.35);box-shadow:var(--shadow)}
+.qa summary{
+  cursor:pointer;font-weight:700;font-size:.97rem;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"＋";color:var(--brand);font-weight:900;font-size:1.05rem;flex:none}
+.qa details[open] summary::after{content:"—"}
+.qa details p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+
+/* 数字条 */
+.stats-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#b45309);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  box-shadow:var(--shadow-lg);
+}
+.stats-band .grid{grid-template-columns:repeat(4,1fr);text-align:center;gap:1rem}
+.stats-band .n{font-size:clamp(1.5rem,4vw,2.1rem);font-weight:900;color:var(--accent);line-height:1.1}
+.stats-band .t{font-size:.86rem;opacity:.92}
+
+/* 订阅/投稿 */
+.cta-panel{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:clamp(1.4rem,4vw,2.4rem);box-shadow:var(--shadow);
+}
+.cta-panel h2{margin-bottom:.5rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input[type=text]{
+  flex:1 1 220px;font:inherit;padding:.7rem .95rem;border-radius:10px;border:1px solid var(--line);
+  background:#fdf9f4;color:var(--ink);
+}
+.form-row input:focus{outline:none;border-color:var(--brand-light);background:#fff;box-shadow:0 0 0 3px rgba(251,146,60,.2)}
+.hint{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem}
+
+/* 页脚 */
+footer.site-footer{background:#231a15;color:#e8dfd5;margin-top:clamp(2rem,6vw,4rem);padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+footer h4{font-size:1rem;color:#fff;margin:0 0 .9rem;font-weight:800}
+footer a{color:#cfc3b6;font-size:.9rem;transition:color .2s}
+footer a:hover{color:var(--accent)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer p{font-size:.88rem;color:#b9ab9c;margin-bottom:.7rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9c8d7e}
+
+/* 弹窗 & Toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,20,12,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem 1.6rem;width:min(440px,94vw);box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-soft)}
+.modal .modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#231a15;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:700;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(194,65,12,.4);
+  display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-band .grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .notice-inner{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .cta-panel{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-flex;align-items:center;justify-content:center}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw;
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.15rem}
+  nav.mainnav a{padding:.75rem .8rem}
+  .nav-actions .btn{padding:.5rem .85rem;font-size:.86rem}
+  .grid-3,.grid-2,.explain{grid-template-columns:1fr}
+  .stats-band .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{gap:1.1rem}
+  .filter-bar{padding:.75rem}
+  .search-box{max-width:none}
+  footer .cols{grid-template-columns:1fr}
+  .topbar .container{flex-direction:column;gap:.2rem;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>今日更新 <strong id="todayCount">128</strong> 条传奇开服信息 · 覆盖复古合击与高爆版本</span>
+    <span>更新时间：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="7777pk传奇网站发布网">
+      <span class="mark" aria-hidden="true">PK</span>
+      7777pk传奇网站发布网
+    </a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#opening">开服表</a></li>
+        <li><a href="#news">新服资讯</a></li>
+        <li><a href="#guide">选服攻略</a></li>
+        <li><a href="#versions">版本解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">投稿合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" type="button" id="shareTop">分享站点</button>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>7777pk传奇网站发布网<br><span>每日更新传奇新服开服表</span></h1>
+        <p class="lead">这里是老玩家与新区爱好者共同使用的传奇开服信息发布平台。我们把散落在各个渠道的开服公告整理成一张清晰的开服表，按版本分类、按时间排序，让每一次进新区都能带着信息出发。</p>
+        <p class="lead">从经典复古、热血合击到高爆打金与微端新作，7777pk传奇网站发布网持续收录经过基础核验的服务器条目，配套推出选服攻略与版本点评，帮助你用更短的时间筛出值得投入的新区。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#opening">查看今日开服表</a>
+          <a class="btn btn-ghost" href="#news">阅读新服资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">3,860+</div><div class="lbl">收录开服条目</div></div>
+          <div><div class="num">12 类</div><div class="lbl">版本风格分类</div></div>
+          <div><div class="num">每日 06:00</div><div class="lbl">开服表定时更新</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="玩家在电脑前查看传奇新服开服表与版本信息" loading="eager" width="900" height="600">
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span>开服表已同步至 12月3日</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 今日公告 -->
+  <section class="section" id="announce">
+    <div class="container notice-inner">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">今日公告</span>
+          <h2>开服快讯与版本动态一览</h2>
+          <p>以下条目由平台编辑每日巡检整理，包含新服时间、版本特点与开区节奏，方便你在开服前完成一轮快速筛选。</p>
+        </div>
+        <ul class="notice-list">
+          <li><b>08:30 复古一区</b>　1.76 经典还原版本开区，装备保值区间稳定，适合喜欢慢节奏积累的玩家。</li>
+          <li><b>10:00 合击双线</b>　战道合击新服开放，前期升级节奏偏快，团队副本开放时间调整为晚间档。</li>
+          <li><b>13:00 高爆打金</b>　爆率型服务器开区，掉落实测透明，支持散人单刷与组队分区。</li>
+          <li><b>16:00 微端新区</b>　轻量客户端版本上线，低配设备也能流畅参与沙城争夺。</li>
+          <li><b>20:00 怀旧长线</b>　长周期养成服开放，等级上限分段解锁，主打长期稳定运营。</li>
+        </ul>
+      </div>
+      <aside class="info-box" aria-label="选服小贴士">
+        <h3>选服三步法</h3>
+        <ul>
+          <li>先看开区时间，避开人流最拥挤的首日高峰。</li>
+          <li>再确认版本风格，复古、合击、高爆的养成节奏差异很大。</li>
+          <li>最后看在线时段，与自己的休息时间匹配的服务器更容易坚持。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 开服表 -->
+  <section class="section" id="opening" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">开服表</span>
+        <h2>传奇新服开服表（实时筛选）</h2>
+        <p>使用下方标签按版本风格筛选，或在搜索框输入区服名称、版本关键词进行即时过滤。所有条目均标注开区时间与推荐人群，点击卡片内按钮可标记收藏。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="开服表筛选工具">
+        <div class="tags" id="tagGroup">
+          <button class="tag-btn active" type="button" data-tag="all">全部</button>
+          <button class="tag-btn" type="button" data-tag="复古">复古</button>
+          <button class="tag-btn" type="button" data-tag="合击">合击</button>
+          <button class="tag-btn" type="button" data-tag="高爆">高爆</button>
+          <button class="tag-btn" type="button" data-tag="微端">微端</button>
+          <button class="tag-btn" type="button" data-tag="长线">长线</button>
+        </div>
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索区服或版本关键词" aria-label="搜索开服信息">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="serverGrid">
+        <article class="card" data-tag="复古" data-keyword="复古一区 1.76 经典还原">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="复古传奇1.76版本开服表条目配图，展示经典画面与地图场景" loading="lazy" width="700" height="394">
+            <span class="card-tag">复古</span>
+          </div>
+          <div class="card-body">
+            <h3>复古一区 · 1.76 经典还原</h3>
+            <div class="meta"><span>开区：08:30</span><span>线路：双线</span><span class="hot">推荐度 9.2</span></div>
+            <p>保留早期版本的地图与装备体系，升级曲线平缓，适合习惯慢节奏积累、重视装备保值的玩家。</p>
+            <div class="card-foot">
+              <span class="meta"><span>人气 1.2 万</span></span>
+              <div class="actions">
+                <button class="act like-btn" type="button" data-count="328">👍 <span>328</span></button>
+                <button class="act save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="合击" data-keyword="合击双线 战道合击 新服">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=700&q=70" alt="合击传奇新服开区宣传配图，突出战道合击与团队副本玩法" loading="lazy" width="700" height="394">
+            <span class="card-tag">合击</span>
+          </div>
+          <div class="card-body">
+            <h3>合击双线 · 战道合击新服</h3>
+            <div class="meta"><span>开区：10:00</span><span>线路：三线</span><span class="hot">推荐度 8.8</span></div>
+            <p>合击体系完整，前期成长速度较快，团队副本集中在晚间开放，适合偏好协作玩法的固定队。</p>
+            <div class="card-foot">
+              <span class="meta"><span>人气 9,600</span></span>
+              <div class="actions">
+                <button class="act like-btn" type="button" data-count="256">👍 <span>256</span></button>
+                <button class="act save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="高爆" data-keyword="高爆打金 爆率 散人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=700&q=70" alt="高爆率传奇打金服配图，展示装备掉落与散人单刷场景" loading="lazy" width="700" height="394">
+            <span class="card-tag">高爆</span>
+          </div>
+          <div class="card-body">
+            <h3>高爆打金 · 散人友好区</h3>
+            <div class="meta"><span>开区：13:00</span><span>线路：双线</span><span class="hot">推荐度 9.0</span></div>
+            <p>掉落信息公开展示，支持散人单刷通道，节奏偏快，适合时间零散但希望稳定产出的玩家。</p>
+            <div class="card-foot">
+              <span class="meta"><span>人气 1.5 万</span></span>
+              <div class="actions">
+                <button class="act like-btn" type="button" data-count="411">👍 <span>411</span></button>
+                <button class="act save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="微端" data-keyword="微端新区 轻量客户端 低配">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="微端传奇新区配图，强调轻量客户端与低配置设备流畅运行" loading="lazy" width="700" height="394">
+            <span class="card-tag">微端</span>
+          </div>
+          <div class="card-body">
+            <h3>微端新区 · 轻量客户端</h3>
+            <div class="meta"><span>开区：16:00</span><span>线路：双线</span><span class="hot">推荐度 8.5</span></div>
+            <p>客户端体积小、启动快，老设备也能参与大规模城战，适合通勤碎片时间与轻量体验。</p>
+            <div class="card-foot">
+              <span class="meta"><span>人气 8,200</span></span>
+              <div class="actions">
+                <button class="act like-btn" type="button" data-count="188">👍 <span>188</span></button>
+                <button class="act save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="长线" data-keyword="怀旧长线 分段养成 稳定运营">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511512578320-8bf38c6c0a86?auto=format&fit=crop&w=700&q=70" alt="怀旧长线传奇服配图，表现长期养成与稳定开区节奏" loading="lazy" width="700" height="394">
+            <span class="card-tag">长线</span>
+          </div>
+          <div class="card-body">
+            <h3>怀旧长线 · 分段养成区</h3>
+            <div class="meta"><span>开区：20:00</span><span>线路：单线</span><span class="hot">推荐度 8.9</span></div>
+            <p>等级上限按周期解锁，强调长期运营与社区生态，适合把它当作长期副游慢慢经营。</p>
+            <div class="card-foot">
+              <span class="meta"><span>人气 1.1 万</span></span>
+              <div class="actions">
+                <button class="act like-btn" type="button" data-count="302">👍 <span>302</span></button>
+                <button class="act save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="复古" data-keyword="经典怀旧 复古新区 城战">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?auto=format&fit=crop&w=700&q=70" alt="经典怀旧复古传奇新区配图，展示城战与行会集结画面" loading="lazy" width="700" height="394">
+            <span class="card-tag">复古</span>
+          </div>
+          <div class="card-body">
+            <h3>经典怀旧 · 复古新区</h3>
+            <div class="meta"><span>开区：22:00</span><span>线路：双线</span><span class="hot">推荐度 8.6</span></div>
+            <p>行会生态成熟，城战周期固定，适合愿意围绕固定行会长期参与集体活动的老玩家。</p>
+            <div class="card-foot">
+              <span class="meta"><span>人气 7,400</span></span>
+              <div class="actions">
+                <button class="act like-btn" type="button" data-count="176">👍 <span>176</span></button>
+                <button class="act save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState">没有找到匹配的开服条目，试试更换标签或搜索「复古」「合击」「高爆」等关键词。</div>
+    </div>
+  </section>
+
+  <!-- 新服资讯 -->
+  <section class="section" id="news" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">新服资讯</span>
+        <h2>近期版本动态与开区节奏</h2>
+        <p>开服信息只是入口，版本改动与运营节奏同样决定体验。下面按时间顺序梳理近期值得关注的几条动态。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="time">12月3日 · 版本调整</div>
+          <h3>复古线装备掉落权重微调</h3>
+          <p>多条复古线在保持整体掉率不变的前提下，对中段装备的分布做了小幅调整，前期成长体验更加平滑，长期积累的装备保值逻辑依旧成立。</p>
+        </li>
+        <li>
+          <div class="time">12月2日 · 开区反馈</div>
+          <h3>合击双线晚间副本场次增加</h3>
+          <p>根据玩家在线时段统计，合击玩法区新增夜间副本场次，固定队不必再为时间冲突频繁换区，团队协作体验明显提升。</p>
+        </li>
+        <li>
+          <div class="time">12月1日 · 环境说明</div>
+          <h3>高爆区散人通道扩容</h3>
+          <p>高爆版本区对散人单刷通道进行了扩容处理，单人玩家的资源获取路径更加清晰，组队与单刷两种节奏都能被照顾到。</p>
+        </li>
+        <li>
+          <div class="time">11月29日 · 稳定性</div>
+          <h3>微端版本城战并发优化</h3>
+          <p>轻量客户端在多人城战场次中的加载表现得到优化，低配设备参与大型行会活动的门槛进一步降低，开区首日拥堵情况有所缓解。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 选服攻略 -->
+  <section class="section" id="guide" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">选服攻略</span>
+        <h2>如何从传奇发布站挑出适合自己的新区</h2>
+        <p>信息越多，判断越需要方法。下面这几条经验来自长期玩家的实际体验，配合开服表使用效果更好。</p>
+      </div>
+      <div class="explain">
+        <div>
+          <div class="explain-img">
+            <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=800&q=70" alt="玩家整理传奇新服开服表与版本对比笔记的桌面场景" loading="lazy" width="800" height="450">
+          </div>
+          <h3 style="margin-top:1.2rem">先定节奏，再挑服务器</h3>
+          <p>很多玩家习惯先看人气，但真正影响长期体验的往往是节奏。复古版本的成长曲线偏慢，装备与等级的每一层提升都需要时间沉淀；高爆版本则把成长压缩在较短的周期内，日常时间投入少也能看到产出。先判断自己这半年能投入多少时间，再决定进入哪一类服务器，比单纯追热度更靠谱。</p>
+          <p>在7777pk传奇网站发布网的开服表中，每个条目都标注了版本风格与推荐人群，这份标注不是排名，而是一种节奏提示。当天想快速上手就选高爆或合击线，想把游戏当成长期副游则更适合长线与复古线。</p>
+        </div>
+        <div>
+          <div class="qa">
+            <details open>
+              <summary>开区首日一定要挤进去吗？</summary>
+              <p>不一定。首日人多、资源竞争激烈，体验反而容易焦虑。选择开区后第二到第三天的时段进入，既能避开拥堵，也能借助已有玩家形成的社区氛围快速融入。</p>
+            </details>
+            <details>
+              <summary>双线区和单线区有什么区别？</summary>
+              <p>双线区通常在不同网络环境下都能保持稳定连接，适合跨地域组建固定队；单线区常见于强调社区生态的长线服，玩家群体相对集中，行会结构更稳定。</p>
+            </details>
+            <details>
+              <summary>看到推荐度很高的区就一定要进吗？</summary>
+              <p>推荐度综合了版本完成度、开区节奏与玩家反馈，只是参考维度之一。如果你的在线时段与服务器的活动时间错开，再高的推荐度也未必适合自己。</p>
+            </details>
+            <details>
+              <summary>收藏功能有什么用？</summary>
+              <p>在开服表中收藏感兴趣的条目，可以快速标记备选区服。收藏状态会即时显示在按钮上，方便你在多个候选之间反复比较后做决定。</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本解析 -->
+  <section class="section" id="versions" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">版本解析</span>
+        <h2>四类常见传奇版本的体验差异</h2>
+        <p>同样是开服表上的一个条目，背后的版本逻辑差别很大。下面的对比帮助你理解自己更偏向哪种玩法结构。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=720&q=70" alt="复古传奇版本对比配图，呈现慢节奏积累与装备保值主题" loading="lazy" width="720" height="405">
+            <span class="card-tag">复古线</span>
+          </div>
+          <div class="card-body">
+            <h3>复古线：慢节奏的确定性</h3>
+            <p>复古线的核心价值在于确定性。地图结构熟悉、装备体系稳定、成长路径清晰，即使几个月不上线，回来也能迅速想起该做什么。它不追求短期的爆发感，而是用稳定的积累换取长期的心理安定感，适合愿意把游戏当作生活一部分的玩家。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600861195091-690c92f1ab6f?auto=format&fit=crop&w=720&q=70" alt="合击传奇版本对比配图，体现双人组合与团队协作玩法" loading="lazy" width="720" height="405">
+            <span class="card-tag">合击线</span>
+          </div>
+          <div class="card-body">
+            <h3>合击线：协作带来的节奏感</h3>
+            <p>合击玩法把两个人的配合放大成战斗核心，技能衔接与站位判断会直接影响效率。它更适合有固定伙伴或稳定行会的玩家，团队副本与城战是体验主线，一个人玩很难体会其中的层次。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=720&q=70" alt="高爆打金版本对比配图，展示装备掉落与热闹交易场景" loading="lazy" width="720" height="405">
+            <span class="card-tag">高爆线</span>
+          </div>
+          <div class="card-body">
+            <h3>高爆线：时间碎片也能有反馈</h3>
+            <p>高爆版本把成长周期压缩，掉落的即时反馈更明显，零散的一两个小时也能形成可感知的产出。它适合工作繁忙但希望保持参与感的玩家，代价是长期深度相对有限，需要接受较快的节奏更替。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1584483766114-2cea6facdf57?auto=format&fit=crop&w=720&q=70" alt="微端与长线传奇版对比配图，强调轻量客户端与长期运营" loading="lazy" width="720" height="405">
+            <span class="card-tag">微端与长线</span>
+          </div>
+          <div class="card-body">
+            <h3>微端与长线：门槛与耐心的平衡</h3>
+            <p>微端版本降低了设备与启动门槛，让低配设备也能参与大型活动；长线版本则以分段解锁的方式延长成长周期。两者分别解决进入门槛与留存耐心的问题，常常被放在同一张开服表里供不同人群挑选。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数字条 -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="stats-band">
+        <div class="grid">
+          <div><div class="n">3,860+</div><div class="t">累计收录开服条目</div></div>
+          <div><div class="n">128</div><div class="t">今日新增开服信息</div></div>
+          <div><div class="n">12</div><div class="t">覆盖版本风格分类</div></div>
+          <div><div class="n">6h</div><div class="t">开服表巡查更新间隔</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于开服表与发布站的说明</h2>
+        <p>整理玩家最关心的几个问题，帮助你更快理解平台的使用方式与信息边界。</p>
+      </div>
+      <div class="qa">
+        <details open>
+          <summary>7777pk传奇网站发布网多久更新一次开服表？</summary>
+          <p>开服表每日清晨完成一轮集中更新，白天根据新增开服公告进行补充同步。遇到新版本上线或集中开区时段，更新频率会适当提高，确保开区时间准确可查。</p>
+        </details>
+        <details>
+          <summary>为什么开服表中的条目会有不同的推荐度？</summary>
+          <p>推荐度综合版本完成度、开区节奏、线路情况与玩家反馈形成，用来提示节奏与人群匹配程度，并非优劣排名，也不代表任何收益承诺。</p>
+        </details>
+        <details>
+          <summary>我可以在平台提交新服信息吗？</summary>
+          <p>可以。在页面下方的投稿合作区域留下区服名称与开区时间，编辑会进行基础信息核验后安排收录，重点核对开区时间、版本风格与线路设置。</p>
+        </details>
+        <details>
+          <summary>搜索和标签筛选会保留状态吗？</summary>
+          <p>标签筛选与关键词搜索会实时生效并给出即时反馈，两者可以叠加使用。切换标签后搜索词仍会保留，方便你在同一关键词下对比不同版本的开区情况。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿合作 -->
+  <section class="section" id="contact" style="padding-top:0">
+    <div class="container">
+      <div class="cta-panel">
+        <div>
+          <span class="eyebrow" style="display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand);background:rgba(194,65,12,.1);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem">投稿合作</span>
+          <h2>提交你的新服信息</h2>
+          <p style="color:var(--ink-soft)">如果你有新的传奇开服信息希望被更多玩家看到，可以在下方留下区服名称与开区时间。信息经基础核验后会进入开服表的待排期队列，编辑会主动联系确认细节。</p>
+          <div class="form-row">
+            <input type="text" id="submitInput" placeholder="填写区服名称与开区时间" aria-label="填写要提交的开服信息">
+            <button class="btn btn-primary" type="button" id="submitBtn">提交投稿</button>
+          </div>
+          <p class="hint">我们只记录开服信息与版本风格，不涉及任何账号交易或代充内容。</p>
+        </div>
+        <div class="info-box">
+          <h3>收录范围</h3>
+          <ul>
+            <li>复古、合击、高爆、微端与长线等常见版本类型。</li>
+            <li>需提供清晰的区服名称、开区时间与线路信息。</li>
+            <li>同一区服的重复提交会合并处理，避免信息堆积。</li>
+            <li>核验周期通常为 1—2 个工作日。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h4>7777pk传奇网站发布网</h4>
+        <p>专注传奇开服信息整理与版本解析的发布站。每日更新开服表，帮助玩家按节奏、按风格找到适合自己的新区。</p>
+        <p>信息仅作整理与参考，请玩家理性选择、合理安排时间。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#opening">传奇开服表</a></li>
+          <li><a href="#news">新服资讯</a></li>
+          <li><a href="#guide">选服攻略</a></li>
+          <li><a href="#versions">版本解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>版本分类</h4>
+        <ul>
+          <li><a href="#opening">复古传奇</a></li>
+          <li><a href="#opening">合击传奇</a></li>
+          <li><a href="#opening">高爆打金</a></li>
+          <li><a href="#opening">微端新区</a></li>
+          <li><a href="#opening">长线怀旧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#opening">今日开服表</a></li>
+          <li><a href="#contact">新服投稿</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 7777pk传奇网站发布网 · 开服信息整理与版本解析</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" type="button" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已准备就绪。</p>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* 移动端导航折叠 */
+  var menuToggle = $('#menuToggle'), mainnav = $('#mainnav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  $$('#mainnav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainnav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toastEl = $('#toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var mask = $('#modalMask'), modalTitle = $('#modalTitle'), modalText = $('#modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  $('#modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 分享 */
+  function shareSite(){
+    var link = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        toast('站点链接已复制，快去分享给朋友吧');
+      }).catch(function(){
+        openModal('分享提示','复制链接：' + link);
+      });
+    } else {
+      openModal('分享提示','复制链接：' + link);
+    }
+  }
+  $('#shareTop').addEventListener('click', shareSite);
+
+  /* 标签筛选 + 搜索过滤 */
+  var cards = $$('#serverGrid .card');
+  var emptyState = $('#emptyState');
+  var currentTag = 'all';
+  var searchInput = $('#searchInput');
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-keyword') + ' ' + card.innerText).toLowerCase();
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      if(matchTag && matchKw){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  $$('#tagGroup .tag-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      $$('#tagGroup .tag-btn').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+      toast('已切换到「' + btn.textContent + '」分类');
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞与收藏 */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+      } else {
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        toast('已为这条开服信息点赞');
+      }
+    });
+  });
+
+  $$('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入你的备选区服');
+      }
+    });
+  });
+
+  /* 投稿反馈 */
+  $('#submitBtn').addEventListener('click', function(){
+    var val = ($('#submitInput').value || '').trim();
+    if(!val){
+      openModal('投稿提示','请先填写区服名称与开区时间，再提交投稿。');
+      return;
+    }
+    $('#submitInput').value = '';
+    openModal('投稿已收到','感谢你的提交，编辑会在 1—2 个工作日内完成基础核验，并同步到开服表待排期队列。');
+  });
+
+  /* 回到顶部 */
+  var backTop = $('#backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "7777pk传奇网站发布网",
+  "alternateName": "7777pk传奇发布站",
+  "description": "7777pk传奇网站发布网是专注传奇游戏的开服信息发布站，每日更新传奇新服开服表、复古传奇、高爆版本与打金攻略。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "7777pk传奇网站发布网"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://www.example.com/#opening?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
